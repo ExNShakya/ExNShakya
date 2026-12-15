@@ -46,4 +46,4 @@ September 2025 – September 2029 (Expected)
 
 ---
 
-<h3 align="center">Thanks for visiting my profile! ⭐</h3>
+<h3 align="center">Thanks For Visiting</h3>
