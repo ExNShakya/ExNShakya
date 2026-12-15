@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi, I'm Nison Shakya 👋</h1>
+<h1 align="center">Greetings, My name is Nison Shakya</h1>
 
 <h3 align="center">Data Science Student | Python & Java Learner</h3>
 
@@ -36,7 +36,10 @@ September 2025 – September 2029 (Expected)
 ## 🌍 Languages
 
 - English
-
+- Chinese
+- Nepali
+- Spanish
+  
 ## 📫 Contact Me
 
 - GitHub: [@ExNshakya](https://github.com/ExNshakya)
