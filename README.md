@@ -1,16 +1,46 @@
-## Hi there 👋
 
-<!--
-**ExNShakya/ExNShakya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Nison Shakya 👋</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">Data Science Student | Python & Java Learner</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🙋‍♂️ About Me
+
+- 🎓 Currently pursuing a Bachelor's degree in Data Science at Keele University.
+- 💻 Interested in programming, technology and data science.
+- 🐍 Learning Python and Java.
+- 🌐 Interested in networking and network security.
+- 🧠 Enjoy solving problems and learning new technologies.
+- 🚀 Open to internship and learning opportunities.
+
+## 🎓 Education
+
+**Bachelor in Data Science**
+
+Keele University
+
+September 2025 – September 2029 (Expected)
+
+## 🛠️ Technical Skills
+
+- Python
+- Java
+- Network Design & Implementation
+- Network Security & Monitoring
+- Network Configuration & Maintenance
+- Performance Optimization
+- Troubleshooting
+- Problem Solving & Analytical Thinking
+
+## 🌍 Languages
+
+- English
+
+## 📫 Contact Me
+
+- GitHub: [@ExNshakya](https://github.com/ExNshakya)
+
+---
+
+<h3 align="center">Thanks for visiting my profile! ⭐</h3>
